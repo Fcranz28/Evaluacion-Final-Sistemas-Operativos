@@ -1,0 +1,5 @@
+bin/
+logs/
+backups/
+resultados/*.csv
+resultados/decisiones.log
