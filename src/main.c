@@ -5,6 +5,7 @@
  *   simserver.exe inicial            -> consola con el servidor en su estado problematico
  *   simserver.exe optimizado         -> consola con las decisiones del equipo aplicadas
  *   simserver.exe inicial --bench    -> mide todo y guarda el CSV (sin consola)
+ *   simserver.exe inicial --servir 20 -> servidor activo 20 s para medirlo desde fuera
  */
 #include "simserver.h"
 
@@ -13,6 +14,9 @@ int main(int argc, char **argv)
     char ruta[128];
     const char *modo = (argc > 1) ? argv[1] : "inicial";
     int bench = (argc > 2 && !strcmp(argv[2], "--bench"));
+    /* --servir N: deja el servidor y la carga activos N segundos, sin consola,
+     * para medirlo desde fuera con perfmon, Get-Process, curl, etc. */
+    int servir = (argc > 3 && !strcmp(argv[2], "--servir")) ? atoi(argv[3]) : 0;
 
     snprintf(ruta, sizeof(ruta), "escenarios/%s.cfg", modo);
     config_cargar(ruta);
@@ -37,7 +41,12 @@ int main(int argc, char **argv)
     if (g_cfg.optimizar) escenario_optimizar();
 
     if (bench) metricas_benchmark();
-    else       consola_ejecutar();
+    else if (servir > 0) {
+        printf("[servir] Servidor activo %d s para medicion externa...\n", servir);
+        fflush(stdout);
+        Sleep((DWORD)servir * 1000);
+    }
+    else consola_ejecutar();
 
     cargas_detener();
     web_detener();

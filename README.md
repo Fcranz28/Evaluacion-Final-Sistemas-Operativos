@@ -34,6 +34,10 @@ scripts\compilar.bat
 bin\simserver.exe inicial        (consola, servidor con los problemas del caso)
 bin\simserver.exe optimizado     (consola, con las decisiones del equipo aplicadas)
 scripts\benchmark.bat            (mide antes y después y genera resultados\comparacion.csv)
+powershell -ExecutionPolicy Bypass -File scripts\capturas.ps1
+                                 (capturas PNG fechadas de perfmon, Get-Process, Measure-Command y la consola,
+                                  antes y después, en evidencias\capturas\)
+bin\simserver.exe inicial --servir 25   (servidor activo 25 s, sin consola, para medirlo desde fuera)
 ```
 Mientras la consola está abierta, desde otra terminal:
 ```

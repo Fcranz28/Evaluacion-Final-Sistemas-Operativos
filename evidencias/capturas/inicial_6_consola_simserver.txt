@@ -1,0 +1,39 @@
+﻿PS SimServer> simserver.exe  (simular, free, df, ss, usuarios)
+top - CPU total 94.3 % | carga promedio 5.24 | cambios de contexto 2564
+  Nucleo 0 [||||||||||||||||||  ]  94.5 %
+  Nucleo 1 [||||||||||||||||||  ]  93.6 %
+  Nucleo 2 [||||||||||||||||||  ]  94.3 %
+  Nucleo 3 [||||||||||||||||||  ]  94.9 %
+Peticiones atendidas 200/200 | respuesta promedio 9.3 ticks | maxima 21 ticks
+
+          total(MB)      usada      cache      libre
+RAM:           16.0       15.1        0.9        0.0
+Swap:          32.0       32.0
+Accesos 7546 | fallos de pagina 1704 (22.6 %) | swap-out 1019 | swap-in 75
+Reemplazo=fifo swappiness=60
+Sistema de archivos  Tamano(MB)  Usado(MB)  Libre(MB)  Uso%  Montado en
+/dev/sda1 (ext4)           2048       1950         98  95.2%  /
+Cortafuegos: INACTIVO
+SERVICIO   PUERTO ESTADO   EXPUESTO   VERSION      NOTA
+sshd           22 LISTEN   SI         8.2          (actualizacion pendiente)
+ftpd           21 LISTEN   SI         3.0.3        nadie lo usa (actualizacion pendiente)
+telnetd        23 LISTEN   SI         0.17         nadie lo usa
+intranet     8080 LISTEN   SI         1.0
+smbd          445 LISTEN   SI         4.11         (actualizacion pendiente)
+dbventas     3306 LISTEN   SI         8.0.20       (actualizacion pendiente)
+cupsd         631 LISTEN   SI         2.3          nadie lo usa (actualizacion pendiente)
+rdpd         3389 LISTEN   SI         0.9          nadie lo usa (actualizacion pendiente)
+USUARIO      UID GRUPO      GRUPOS EXTRA         ADMIN  COMPARTIDA  ESTADO
+admin       1000 sistemas                        SI     SI          activa
+ventas      1001 ventas                          no     SI          activa
+invitado    1002 invitados                       no     SI          activa
+sysadmin    1003 sistemas                        SI     no          activa
+jperez      1004 ventas                          SI     no          activa
+cflores     1005 ventas                          SI     no          activa
+mquispe     1006 logistica                       SI     no          activa
+avargas     1007 logistica                       no     no          activa
+lrojas      1008 gerencia                        SI     no          activa
+rhuaman     1009 rrhh                            no     no          activa
+Administradores: 6 | cuentas compartidas activas: 3 | archivos con escritura para todos: 19
+
+Fecha: 2026-11-18 21:44:26  |  Modo: inicial  |  Carga: semilla 42, 8 hilos reales, 256 MB, 50 peticiones web

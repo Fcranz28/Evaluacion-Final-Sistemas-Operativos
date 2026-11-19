@@ -1,0 +1,6 @@
+﻿PS SimServer> Get-Process -Id 27864
+   Id ProcessName CPU(s) WS(MB) Privada(MB) Hilos Handles PriorityClass
+   -- ----------- ------ ------ ----------- ----- ------- -------------
+27864 simserver     62.6  261.5       257.9    13      80        Normal
+
+Fecha: 2026-11-18 21:44:09  |  Modo: inicial  |  Carga: semilla 42, 8 hilos reales, 256 MB, 50 peticiones web

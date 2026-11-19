@@ -1,0 +1,6 @@
+﻿PS SimServer> Get-NetTCPConnection -State Listen -LocalPort 8080
+LocalAddress LocalPort  State OwningProcess
+------------ ---------  ----- -------------
+127.0.0.1         8080 Listen         27864
+
+Fecha: 2026-11-18 21:44:13  |  Modo: inicial  |  Carga: semilla 42, 8 hilos reales, 256 MB, 50 peticiones web

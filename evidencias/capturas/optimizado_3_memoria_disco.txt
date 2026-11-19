@@ -1,0 +1,10 @@
+﻿PS SimServer> Get-CimInstance Win32_PerfFormattedData_PerfOS_Memory, _PagingFile, _PhysicalDisk
+Memoria disponible (MB)                 15559
+Memoria comprometida en uso (%)            65
+Paginas por segundo                         0
+Fallos de pagina por segundo             2316
+Archivo de paginacion en uso (%)            9
+Tiempo de disco (%)                         1
+Transferencias de disco por seg.          140
+
+Fecha: 2026-11-18 21:44:34  |  Modo: optimizado  |  Carga: semilla 42, 8 hilos reales, 256 MB, 50 peticiones web

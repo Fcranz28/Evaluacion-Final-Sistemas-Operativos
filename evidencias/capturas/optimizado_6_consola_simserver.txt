@@ -1,0 +1,35 @@
+﻿PS SimServer> simserver.exe  (simular, free, df, ss, usuarios)
+top - CPU total 34.2 % | carga promedio 1.47 | cambios de contexto 1190
+  Nucleo 0 [||||||||||||||      ]  72.8 %
+  Nucleo 1 [|||||||             ]  39.5 %
+  Nucleo 2 [|||                 ]  17.1 %
+  Nucleo 3 [|                   ]   7.4 %
+Peticiones atendidas 200/200 | respuesta promedio 4.1 ticks | maxima 10 ticks
+
+          total(MB)      usada      cache      libre
+RAM:           16.0       14.1        1.9        0.0
+Swap:          32.0        0.4
+Accesos 2736 | fallos de pagina 702 (25.7 %) | swap-out 10 | swap-in 3
+Reemplazo=lru swappiness=10
+Sistema de archivos  Tamano(MB)  Usado(MB)  Libre(MB)  Uso%  Montado en
+/dev/sda1 (ext4)           2048        635       1413  31.0%  /
+Cortafuegos: ACTIVO (denegar por defecto)
+SERVICIO   PUERTO ESTADO   EXPUESTO   VERSION      NOTA
+sshd           22 LISTEN   SI         9.6
+intranet     8080 LISTEN   SI         1.0
+smbd          445 LISTEN   SI         4.19
+dbventas     3306 LISTEN   no         8.0.40
+USUARIO      UID GRUPO      GRUPOS EXTRA         ADMIN  COMPARTIDA  ESTADO
+admin       1000 sistemas                        no     SI          bloqueada
+ventas      1001 ventas                          no     SI          bloqueada
+invitado    1002 invitados                       no     SI          bloqueada
+sysadmin    1003 sistemas                        SI     no          activa
+jperez      1004 ventas                          no     no          activa
+cflores     1005 ventas                          no     no          activa
+mquispe     1006 logistica                       no     no          activa
+avargas     1007 logistica                       no     no          activa
+lrojas      1008 gerencia   ventas               no     no          activa
+rhuaman     1009 rrhh                            no     no          activa
+Administradores: 1 | cuentas compartidas activas: 0 | archivos con escritura para todos: 0
+
+Fecha: 2026-11-18 21:44:52  |  Modo: optimizado  |  Carga: semilla 42, 8 hilos reales, 256 MB, 50 peticiones web

@@ -1,0 +1,14 @@
+﻿PS SimServer> Measure-Command { (New-Object Net.WebClient).DownloadString('http://localhost:8080/ventas') }   # x50
+TotalMilliseconds : 8.88
+TotalMilliseconds : 5.97
+TotalMilliseconds : 7.59
+TotalMilliseconds : 5.54
+...
+
+Peticiones : 50
+Mediana    : 5.69 ms
+Promedio   : 6.34 ms
+p95        : 8.48 ms
+Maximo     : 8.88 ms
+
+Fecha: 2026-11-18 21:44:12  |  Modo: inicial  |  Carga: semilla 42, 8 hilos reales, 256 MB, 50 peticiones web
